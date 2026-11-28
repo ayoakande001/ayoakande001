@@ -1,10 +1,12 @@
 ## Hi there 👋
 # 👋 Hi, I'm Ayoola Akande
 
-### Data Analyst | Business Intelligence | Data Visualization
 
-I'm a Data Analyst passionate about transforming raw data into meaningful insights that drive informed business decisions. I work with data to uncover trends, identify patterns, solve business problems, and communicate findings through clear reports and interactive dashboards.
-With a background in Computer Science Education, I combine analytical thinking, technical skills, and effective communication to bridge the gap between data and business decision-making.
+
+I'm a Data Professional passionate about transforming raw data into meaningful insights that drive informed business decisions. I work with data to uncover trends, identify patterns, solve business problems, and communicate findings through clear reports and interactive dashboards.
+With a background in Computer Science Education, I combine analytical thinking, technical skills, and effective communication to bridge the gap between data and business decision-making. My goal is not just to analyze data—but to tell compelling stories with it, simplify complexity, and empower action through clarity.
+
+
 
 ---
 
