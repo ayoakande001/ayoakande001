@@ -75,7 +75,7 @@ Here are some areas of my work:
 ## 📈 My Career Focus
 
 I'm interested in opportunities where I can apply data analytics, business intelligence, and visualization to solve business problems.
-I'm continuously improving my technical skills, building practical projects, and learning new ways to make data more useful. Exploring Data Engineering 
+I'm continuously improving my technical skills, building practical projects, and learning new ways to make data more useful. Currently Exploring Data Engineering 
 
 ---
 
