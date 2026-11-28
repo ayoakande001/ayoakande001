@@ -1,4 +1,7 @@
 ## Hi there 👋
+a Data Analyst passionate about transforming raw data into meaningful insights that support smarter business decisions. I enjoy exploring datasets, identifying trends, solving problems, and building interactive dashboards that make complex information easier to understand.
+
+With a background in Computer Science Education and a growing focus on Data Analytics, I combine technical skills, analytical thinking, and communication to bridge the gap between data and decision-making.
 
 <!--
 **ayoakande001/ayoakande001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
